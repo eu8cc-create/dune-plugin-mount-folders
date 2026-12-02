@@ -27,23 +27,13 @@ mount_folders/
 
 ## Установка
 
-### Вариант 1. Из ZIP
+### Из ZIP
 
 1. Соберите архив: `powershell -ExecutionPolicy Bypass -File build.ps1`
    (получится `dune_plugin_mount_folders.zip`).
 2. Скопируйте ZIP на флешку/накопитель, который видит плеер.
 3. В файловом браузере плеера откройте ZIP — штатный установщик поставит плагин.
 4. Плагин появится в «Приложения» → «DUNE HD» → «Монтирование папок».
-
-### Вариант 2. adb push (для разработки)
-
-```sh
-adb connect <IP>:5555
-adb root
-adb push mount_folders /data/data/com.dunehd.app/flashdata/plugins/
-adb shell 'chown -R system:system /data/data/com.dunehd.app/flashdata/plugins/mount_folders'
-adb shell am force-stop com.dunehd.app
-```
 
 ## Как пользоваться
 
