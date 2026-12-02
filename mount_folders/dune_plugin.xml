@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dune_plugin>
+  <name>mount_folders</name>
+  <caption>Монтирование папок</caption>
+  <type>php</type>
+  <params>
+    <program>main.php</program>
+  </params>
+  <version>261201_0005</version>
+  <version_index>5</version_index>
+  <operation_timeout>120</operation_timeout>
+  <entry_points>
+    <entry_point>
+      <parent_media_url>root://applications</parent_media_url>
+      <media_url>mount</media_url>
+      <caption>Монтирование папок</caption>
+      <icon_url>plugin_file://icons/icon.png</icon_url>
+      <actions>
+        <key_enter>
+          <type>plugin_open_folder</type>
+          <data>
+            <media_url>mount</media_url>
+            <caption>Монтирование папок</caption>
+          </data>
+        </key_enter>
+      </actions>
+    </entry_point>
+  </entry_points>
+</dune_plugin>
